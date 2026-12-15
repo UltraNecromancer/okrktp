@@ -1,0 +1,39 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dca-lab"
+version = "0.2.0"
+description = "定投策略实验室 - 面向持续现金注入场景的多资产回测框架 (CNY 本位, XIRR/TWR 双口径)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "707h" }]
+keywords = ["backtest", "dca", "dollar-cost-averaging", "quant", "investment", "xirr", "portfolio"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "akshare>=1.20",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+animation = ["imageio>=2.30", "imageio-ffmpeg>=0.4.9"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["dcalab*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
